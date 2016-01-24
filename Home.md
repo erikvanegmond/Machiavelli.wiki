@@ -1,0 +1,1 @@
+Welcome to the Machiavelli wiki! If this gets big we will need someone to write up a nice intro. Until that time you will have to do with the sallow depths of my limited writing abilities.
