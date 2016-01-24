@@ -1,0 +1,1 @@
+This is were we will keep track of the way we represent the game state.
