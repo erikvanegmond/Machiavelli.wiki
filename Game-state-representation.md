@@ -9,6 +9,7 @@ The game has a few key moments in which events can take place. These are:
    * In this state the characters deck is prepared for the selection of characters by the players: if necessary some cards are removed and shown to all players
 1. rounds_pick_characters
    * In this state the players pick their characters. The game stays in this state until all players have picked their character
+1. turns_call_character
 1. turns_begin
 1. turns_income
 1. turns_general
