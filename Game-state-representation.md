@@ -26,4 +26,18 @@ The game has a few key moments in which events can take place. These are:
    * The points are counted and a winner is declared
 
 ## The state transitions
-1 -> 2
+
+* start_game **to** rounds_pick_characters_prepare
+* rounds_pick_characters_prepare **to**
+* rounds_pick_characters **to** turns_order_players
+* turns_order_players **to** turns_call_character 
+* turns_call_character **to** turns_begin
+* turns_begin **to** turns_income
+* turns_income **to** turns_general
+* turns_general **to** turns_end
+* turns_end **to** rounds_pick_characters_prepare
+* turns_end **to** game_end
+
+
+
+
